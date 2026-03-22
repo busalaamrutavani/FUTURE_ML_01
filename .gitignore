@@ -1,0 +1,35 @@
+# Python dependencies
+python_portable/
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.ipynb_checkpoints/
+
+# Node.js dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.streamlit/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Large data files (optional - usually better to host elsewhere, but superstore.csv is fine for 2MB)
+# superstore.csv
+
+# ML Models and Logs
+*.pkl
+*.joblib
+*.h5
+*.pth
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
